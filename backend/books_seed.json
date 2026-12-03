@@ -1,0 +1,22 @@
+[
+  { "id": 1, "judul": "Algoritma dan Struktur Data Modern", "penulis": "Rinaldi Munir", "kategori": "Ilmu Komputer", "stok": 12 },
+  { "id": 2, "judul": "Arsitektur Komputer & Organisasi", "penulis": "William Stallings", "kategori": "Ilmu Komputer", "stok": 3 },
+  { "id": 3, "judul": "Clean Code: Panduan Praktis", "penulis": "Robert C. Martin", "kategori": "Pemrograman", "stok": 0 },
+  { "id": 4, "judul": "Desain Sistem Terdistribusi", "penulis": "Martin Kleppmann", "kategori": "Arsitektur Sistem", "stok": 7 },
+  { "id": 5, "judul": "Sistem Basis Data Relasional", "penulis": "Abdul Kadir", "kategori": "Basis Data", "stok": 2 },
+  { "id": 6, "judul": "Jaringan Komputer & Protokol Internet", "penulis": "Andrew S. Tanenbaum", "kategori": "Jaringan", "stok": 9 },
+  { "id": 7, "judul": "Dasar-Dasar Internet of Things", "penulis": "Onno W. Purbo", "kategori": "IoT & Hardware", "stok": 15 },
+  { "id": 8, "judul": "Pemrograman Python untuk Backend", "penulis": "Budi Raharjo", "kategori": "Pemrograman", "stok": 4 },
+  { "id": 9, "judul": "Pengantar Kecerdasan Buatan", "penulis": "Stuart Russell", "kategori": "AI & Data", "stok": 0 },
+  { "id": 10, "judul": "Interaksi Manusia dan Komputer", "penulis": "Alan Dix", "kategori": "UI/UX", "stok": 8 },
+  { "id": 11, "judul": "Keamanan Siber dan Kriptografi", "penulis": "Bruce Schneier", "kategori": "Keamanan", "stok": 1 },
+  { "id": 12, "judul": "Rekayasa Perangkat Lunak", "penulis": "Roger S. Pressman", "kategori": "RPL", "stok": 11 },
+  { "id": 13, "judul": "Sistem Operasi Modern", "penulis": "Abraham Silberschatz", "kategori": "Ilmu Komputer", "stok": 6 },
+  { "id": 14, "judul": "Pengembangan Web dengan Vue 3", "penulis": "Evan You", "kategori": "Pemrograman", "stok": 5 },
+  { "id": 15, "judul": "Statistika untuk Ilmu Data", "penulis": "Walpole", "kategori": "AI & Data", "stok": 14 },
+  { "id": 16, "judul": "Manajemen Proyek Teknologi Informasi", "penulis": "Kathy Schwalbe", "kategori": "Manajemen TI", "stok": 2 },
+  { "id": 17, "judul": "Komunikasi Data dan Fiber Optik", "penulis": "Behrouz A. Forouzan", "kategori": "Jaringan", "stok": 0 },
+  { "id": 18, "judul": "Desain Antarmuka Pengguna Efektif", "penulis": "Don Norman", "kategori": "UI/UX", "stok": 10 },
+  { "id": 19, "judul": "Analisis dan Perancangan Sistem", "penulis": "Kendall & Kendall", "kategori": "RPL", "stok": 3 },
+  { "id": 20, "judul": "Mikrokontroler ESP32 & MicroPython", "penulis": "Eko Putra", "kategori": "IoT & Hardware", "stok": 9 }
+]
