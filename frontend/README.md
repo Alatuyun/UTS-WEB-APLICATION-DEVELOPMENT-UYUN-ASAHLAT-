@@ -1,5 +1,20 @@
-# Vue 3 + Vite
+# Mini Dashboard Perpustakaan (Vue 3 + FastAPI)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Proyek Ujian Tengah Semester (UTS) Web Application Development — Soal A (NIM Ganjil: `25120400017`).
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Cara Menjalankan Aplikasi
+nyalakan npm run dev nya di folder frontend
+BUKA http://localhost:5173/ 
+
+### 1. Menjalankan Backend (FastAPI)
+Untuk cek file json http://127.0.0.1:8000/openapi.json
+Untuk cek http://127.0.0.1:8000/docs#/Books/get_books_api_books_get
+
+dengan catatan  venv nya di aktivkan 
+
+cd backend
+python -m venv venv
+# Aktivasi virtual environment (Windows PowerShell):
+.\venv\Scripts\Activate.ps1
+pip install fastapi uvicorn pydantic
+uvicorn main:app --reload
